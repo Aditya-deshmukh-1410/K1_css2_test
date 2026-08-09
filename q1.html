@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        margin: 0;
+    }
+
+    nav{
+        background-color: black;
+        color: aliceblue;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .section1{
+        position: relative;
+        background-color: aqua;
+        width: 100%;
+        height: 70px;
+        margin-top: 10px;
+        left: 20px;
+        color: black;
+        text-align: center;
+    }
+
+    .section2{
+        position: absolute;
+        right: 10px;
+        width: 80px;
+        height: 80px;
+        background-color: brown;
+        top: 90px;
+    }
+
+    .section3{
+
+    }
+    
+    img{
+        width: 50px;
+        height: 50px;
+
+    }
+
+
+</style>
+<body>
+
+    <nav>This is nav</nav>
+    <main>
+        <div class="section2">relative
+            <div class="section3">absolute</div>
+        </div>
+
+        <section class="section3">
+            <img src="./assets/favicon.png" alt="img">
+        </section>
+    </main>
+    <footer>this is footer</footer>
+</body>
+</html>

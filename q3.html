@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>min width</title>
+</head>
+<style>
+    .card{
+        width: 250px;
+        border: 2px solid black;
+        padding: 10px;
+        border-radius: 10px;
+        margin-top: 30px;
+        margin-left: 30px;
+    }
+
+    @media(min-width:500px){
+        .container{
+            display: flex;
+            flex-direction: row;
+            background-color: blanchedalmond;
+        }
+
+        .head{
+            font-size: large;
+            color: aquamarine;
+            background-color: cadetblue;
+        }
+
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="card">
+            <h3 class="head">card 1</h3>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat pariatur odit ipsa consectetur veritatis explicabo soluta quibusdam aut ratione obcaecati, enim, temporibus quos quis. Quasi aliquam repellendus incidunt ipsam molestiae!</div>
+
+        <div class="card">
+            <h3 class="head">card 2</h3>
+            
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sed culpa incidunt quod deleniti quas perferendis dicta, accusamus, iusto architecto quibusdam laudantium velit eum! Saepe voluptates beatae officiis deserunt quibusdam. Accusamus!</div>
+
+        <div class="card">
+            <h3 class="head">card 3</h3>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque assumenda veniam maxime, non voluptas placeat quos officia rem, illo obcaecati quod laborum saepe quasi sed delectus sequi maiores fuga sapiente!</div>
+    </div>
+</body>
+</html>

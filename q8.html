@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    body{
+        margin: 0;
+    }
+
+
+    a{
+        text-decoration: none;
+        color: burlywood;
+    }
+
+    nav{
+        background-color: black;
+        padding: 20px;
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    .card{
+        width: 250px;
+        border: 2px solid black;
+        padding: 10px;
+        border-radius: 10px;
+        margin-top: 30px;
+        margin-left: 30px;
+    }
+
+    .card img {
+        width: 100%;
+    }
+
+    .card p {
+        font-size: 16px;
+    }
+
+    nav img{
+        width: 25px;
+        height: 25px;
+    }
+
+    @media(max-width:500px){
+        .container{
+            display: flex;
+            flex-direction: column;
+        }
+    }
+
+    @media(max-width:500px){
+        nav{
+            display: flex;
+            flex-direction: column;
+        }
+
+        a{
+            text-align: center;
+            padding: 15px;
+            border: 2px solid white;
+        }
+    }
+
+
+</style>
+
+<body>
+    <nav>
+        <img src="./assets/favicon.png" alt="">
+        <a href="">home</a>
+        <a href="">about</a>
+        <a href="">services</a>
+        <a href="">contact</a>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <img src="./assets/img.jpg" alt="img">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <button>submit</button>
+        </div>
+
+        <div class="card">
+            <img src="./assets/img.jpg" alt="img">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <button>submit</button>
+        </div>
+
+        <div class="card">
+            <img src="./assets/img.jpg" alt="img">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <button>submit</button>
+        </div>
+
+        <div class="card">
+            <img src="./assets/img.jpg" alt="img">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <button>submit</button>
+        </div>
+    </div>
+    
+</body>
+</html>

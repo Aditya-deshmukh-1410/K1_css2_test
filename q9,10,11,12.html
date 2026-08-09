@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            margin: 0;
+        }
+
+        table{
+            border-collapse: collapse;
+            border-spacing: 45% 45%;
+            padding: 20px;
+            text-align: center;
+            background-color: bisque;
+            color: black;
+            border-radius: 5px;
+            width: 1000px;
+            height: 300px;
+            margin-top: 50px;
+            margin-left: 50px;
+        }
+
+        tr:nth-child(odd){
+            background-color: aqua;
+        }
+
+        th{
+            /* background-color: brown; */
+            background: linear-gradient(180deg,yellow,blue,green);
+        }
+
+        tr:hover{
+            background-color: blue;
+            color: yellow;
+        }
+
+        td:hover{
+            transition: transform 2s ease;
+            transform: translate(30px) ;
+            transform: rotateX(360deg);
+            transform: rotateY(360deg);
+            transform: rotateZ(360deg);
+            transform: skew(50deg);
+            transform: scale(0.5);
+            transform: perspective(500px) rotateX(360deg);
+        }
+
+
+
+    </style>
+</head>
+<body>
+    
+    <table>
+        <tr>
+            <th>Roll No</th>
+            <th>name</th>
+            <th>html</th>
+            <th>css</th>
+            <th>js</th>
+            <th>total</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>ram</td>
+            <td>33</td>
+            <td>35</td>
+            <td>66</td>
+            <td>100</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>ram</td>
+            <td>33</td>
+            <td>35</td>
+            <td>66</td>
+            <td>100</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>ram</td>
+            <td>33</td>
+            <td>35</td>
+            <td>66</td>
+            <td>100</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>ram</td>
+            <td>33</td>
+            <td>35</td>
+            <td>66</td>
+            <td>100</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>ram</td>
+            <td>33</td>
+            <td>35</td>
+            <td>66</td>
+            <td>100</td>
+        </tr>
+    </table>
+</body>
+</html>
